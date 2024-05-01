@@ -1,3 +1,8 @@
+
+![image](https://github.com/LumirH/pa193/assets/31672125/e0dc0454-e660-4eb2-b1c3-da44a312bc02)
+
+
+
 ## 1. Install dependencies on your VM
             
         sudo apt-get update -y
