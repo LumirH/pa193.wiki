@@ -3,7 +3,7 @@
         Go to URL and register your free account. You should get 200$ USD free credit. 
         https://azure.microsoft.com/en-us/free/
 
-#Task1:
+# Task1:
 
 - [ ] Create resource group pa193 in any region
 
@@ -78,7 +78,7 @@ OPTIONAL
 - [ ] Create private link for the keyvault. Connect to the local service only. 
 
 
-#Task3
+# Task3
 
 - [ ] create self-signed certificate in Azure Keyvault
 
