@@ -1,7 +1,8 @@
 # Create your free Azure account. Go to URL:
 
-        Go to URL and register your free account. You should get 200$ USD free credit. 
-        https://azure.microsoft.com/en-us/free/
+    Go to URL and register your free account. You should get 200$ USD free credit. 
+    https://azure.microsoft.com/en-us/free/
+
 
 # Task1:
 
@@ -24,7 +25,7 @@ OPTIONAL
 
 # Task2
 
-## Preparation:
+### Preparation:
 - [ ] Install python libs on your VM.  
 
             
@@ -50,21 +51,21 @@ OPTIONAL
   - name test, value test
   - you need to have Keyvault administrator role assigned, otherwise you cannot add secret
 
-## Test Managed identity 
+### Test Managed identity 
 - [ ] Authenticate via Managed Identity 
   - Assign most appropriate permission to your VM to access the keyvault
   - Validate using script managed_identity.py (update script to match your keyvault)
 
-## Test using low level CURL methods:
+### Test using low level CURL methods:
   -  `curl 'http://169.254.169.254/metadata/identity/oauth2/token?api-version=2018-02-01&resource=https%3A%2F%2Fvault.azure.net' -H Metadata:true`
   - `curl 'https://<YOUR-KEY-VAULT-URL>/secrets/<secret-name>?api-version=2016-10-01' -H "Authorization: Bearer <ACCESS TOKEN>"`
 
-## Optional
+### Optional
 
-## - [ ] Create service principal 
+   - [ ] Create service principal 
    - register application "demo-app-${YOUR NAME}")
 
-## Test Service principal  
+Test Service principal  
 - [ ] Authenticate via Managed Identity 
   - Assign most appropriate permission to your service principal(application) to access the keyvault
   - Validate using script service_principal.py
