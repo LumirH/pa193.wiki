@@ -1,5 +1,3 @@
-# Task1:
-
 - [ ] Create resource group pa193 in any region
 
 - [ ] Spinup virtual machine. 
