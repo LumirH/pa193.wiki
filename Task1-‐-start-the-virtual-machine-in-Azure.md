@@ -1,3 +1,5 @@
+<img src="https://github.com/LumirH/pa193/assets/31672125/9b7ed2a5-be67-402b-b594-2940b25e3515" width="600">
+
 
 ## 1. Create resource group
 
