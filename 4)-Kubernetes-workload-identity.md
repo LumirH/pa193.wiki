@@ -1,5 +1,4 @@
 
-# Kubernetes workload identity 
 (https://azure.github.io/azure-workload-identity/docs/quick-start.html#1-complete-the-installation-guide)
 
 - [ ] spin up AKS cluster in your subscription
