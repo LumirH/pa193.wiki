@@ -1,6 +1,4 @@
-### Preparation:
-- [ ] Install python libs on your VM.  
-
+## 1. Install dependencies on your VM
             
         sudo apt-get update -y
         sudo apt-get install python3 python3-pip -y
@@ -15,37 +13,45 @@
         git clone https://dev.azure.com/lumirhonus/pa193/_git/nginx-docker
 
 
-- [ ] Create azure keyvault in pa193 resource group
+## 2. Create azure keyvault in your resource group
+
   - Name = pa193-keyvault-${YOUR_NAME}
   - Enable Azure role-based access control
   - Initially enable access from all networks
 
-- [ ] Create sample secret in the keyvault
+<details>
+<summary>Solution</summary>
+
+![image](https://github.com/LumirH/pa193/assets/31672125/c922589a-e97b-4ed5-a0c9-bb0a2e9813e4)
+</details>
+
+
+## 3. Create sample secret in the keyvault
   - name test, value test
   - you need to have Keyvault administrator role assigned, otherwise you cannot add secret
 
 
-### Test Service principal 
-- [ ] Create serviceprincipal 
+## 4. Test to downlod the secret using the Service principal 
    - App registrations => New registration
    - Name application "demo-app-${YOUR NAME}")
    - Create secret for the application, fill the value in the scripts/service_principal.py
 
-   
-   - execute script  python3 service_principal.py. You should get:
+   - execute script  python3 service_principal.py. 
+     You should get:
 
     `Secret with name 'test' and value test was found.`
     
 
 
-### Test Managed identity 
-- [ ] Authenticate via Managed Identity 
+## 5. Test Managed identity 
+  Authenticate via Managed Identity 
   - Assign most appropriate permission to your service principal(application) to access the keyvault
   - Validate using script service_principal.py
 
 
 
-### Test using low level CURL methods:
+## 6. Test to connect using low level CURL command:
+
   Get token:
   - `curl 'http://169.254.169.254/metadata/identity/oauth2/token?api-version=2018-02-01&resource=https%3A%2F%2Fvault.azure.net' -H Metadata:true`
 
@@ -53,9 +59,9 @@
   - `curl 'https://<YOUR-KEY-VAULT-URL>/secrets/<secret-name>?api-version=2016-10-01' -H "Authorization: Bearer <ACCESS TOKEN>"`
 
 
-## Optional task:
+## 7. Connect from VM to Keyvault using private link
 
-- [ ] Create private link for the keyvault. Connect from your virtual machine to the keyvault via secure channel. 
+- Create private link for the keyvault. Connect from your virtual machine to the keyvault via secure channel. 
 
 <details>
 <summary>Solution</summary>
