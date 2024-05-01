@@ -5,7 +5,7 @@
   - `sudo apt install docker.io`
   - allow azureuser to run docker 
 
-- [ ] clone https://dev.azure.com/lumirhonus/pa193/_git/nginx-docker
+- [ ] open folder task3 
 
   - finish the script `download_cert.py` that will download certificate from Keyvault and copy to the disk 
 
