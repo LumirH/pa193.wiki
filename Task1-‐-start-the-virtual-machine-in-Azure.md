@@ -11,7 +11,7 @@ Name it pa193.
 ![image](https://github.com/LumirH/pa193/assets/31672125/53646ab4-b219-4400-999c-55e79762deb1)
 </details>
 
-## 2. Create virtual network in your resource group
+## 2. Create virtual network
 
 <details>
 <summary>Solution</summary>
