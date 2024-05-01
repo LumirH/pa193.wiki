@@ -3,7 +3,7 @@
 - [ ] Spinup virtual machine. 
   - name -- vm1
   - image -- ubuntu server 20.04 
-  - size -- choose cheapest possible
+  - size -- choose cheapest possible (1vcpu, 1gb RAM is enough for this exercise)
   - authenticate -- preferably use your own SSH key
   - enable System assigned managed identity
   - enable integration with Azure AD
