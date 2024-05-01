@@ -1,12 +1,27 @@
 # Spinup VM
-- [ ] Create resource group pa193 in any region
+
+
+## 1. Create resource group pa193 in any region
+
+Find resource groups in the search bar. Click Create. 
+Choose region West Europe. 
 
 <details>
-<summary> Solution</summary>
-  ![image](https://github.com/LumirH/pa193/assets/31672125/53646ab4-b219-4400-999c-55e79762deb1)
+<summary>Solution</summary>
+
+![image](https://github.com/LumirH/pa193/assets/31672125/53646ab4-b219-4400-999c-55e79762deb1)
 </details>
 
-- [ ] Spinup virtual machine. 
+## 2. Create virtual network in your resource group
+
+<details>
+<summary>Solution</summary>
+
+![image](https://github.com/LumirH/pa193/assets/31672125/91cad088-d055-47bd-bc0e-84bed053380d)
+![image](https://github.com/LumirH/pa193/assets/31672125/6f5f4375-4ac0-49a9-80ba-a6a75abed38a)
+</details>
+
+## 3. Spinup virtual machine. 
   - name -- vm1
   - image -- ubuntu server 20.04 
   - size -- choose cheapest possible (1vcpu, 1gb RAM is enough for this exercise)
@@ -16,38 +31,17 @@
 
 <details>
   <summary>Solution</summary>
+
   ![image](https://github.com/LumirH/pa193/assets/31672125/8624dd23-1fe1-46bf-8d5e-fdb22c8175a0)
   ![image](https://github.com/LumirH/pa193/assets/31672125/8fbd94a2-adeb-4c83-a9a5-e81a97ce34d7)
 </details>
 
-- [ ] login to the virtual machine using Putty or similar terminal
+## login to the virtual machine using Putty or similar terminal
   - you need to convert the key to the putty .ppk using puttygen
-
-
 
 ***
 
-OPTIONAL
+## OPTIONAL
 
 If you have completed this task, look around in Azure portal. 
 As bonus activity, restrict access to the virtual machine to your IP address.
-
-- [ ] Restrict access to the VM to your IP address.
-
-
-
-<details>
-  <summary>Solution</summary>
-
-
-
-# Create VNET
-
-![image](https://github.com/LumirH/pa193/assets/31672125/91cad088-d055-47bd-bc0e-84bed053380d)
-![image](https://github.com/LumirH/pa193/assets/31672125/6f5f4375-4ac0-49a9-80ba-a6a75abed38a)
-
-# Create VM
-
-
-
-</details>
