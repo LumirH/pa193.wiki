@@ -24,25 +24,35 @@
   - name test, value test
   - you need to have Keyvault administrator role assigned, otherwise you cannot add secret
 
+
+### Test Service principal 
+- [ ] Create serviceprincipal 
+   - App registrations => New registration
+   - Name application "demo-app-${YOUR NAME}")
+   - Create secret for the application, fill the value in the scripts/service_principal.py
+
+   
+   - execute script  python3 service_principal.py. You should get:
+
+    `Secret with name 'test' and value test was found.`
+    
+
+
 ### Test Managed identity 
-- [ ] Authenticate via Managed Identity 
-  - Assign most appropriate permission to your VM to access the keyvault
-  - Validate using script managed_identity.py (update script to match your keyvault)
-
-### Test using low level CURL methods:
-  -  `curl 'http://169.254.169.254/metadata/identity/oauth2/token?api-version=2018-02-01&resource=https%3A%2F%2Fvault.azure.net' -H Metadata:true`
-  - `curl 'https://<YOUR-KEY-VAULT-URL>/secrets/<secret-name>?api-version=2016-10-01' -H "Authorization: Bearer <ACCESS TOKEN>"`
-
-### Optional
-
-   - [ ] Create service principal 
-   - register application "demo-app-${YOUR NAME}")
-
-Test Service principal  
 - [ ] Authenticate via Managed Identity 
   - Assign most appropriate permission to your service principal(application) to access the keyvault
   - Validate using script service_principal.py
 
+
+
+### Test using low level CURL methods:
+  Get token:
+  - `curl 'http://169.254.169.254/metadata/identity/oauth2/token?api-version=2018-02-01&resource=https%3A%2F%2Fvault.azure.net' -H Metadata:true`
+
+  Use token to retrieve secret
+  - `curl 'https://<YOUR-KEY-VAULT-URL>/secrets/<secret-name>?api-version=2016-10-01' -H "Authorization: Bearer <ACCESS TOKEN>"`
+
+
 ## Optional task:
 
-- [ ] Create private link for the keyvault. Connect to the local service only. 
+- [ ] Create private link for the keyvault. Connect from your virtual machine to the keyvault via secure channel. 
