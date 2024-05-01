@@ -1,6 +1,11 @@
 # Spinup VM
 - [ ] Create resource group pa193 in any region
 
+<details>
+  <summary>Solution</summary>
+  ![image](https://github.com/LumirH/pa193/assets/31672125/53646ab4-b219-4400-999c-55e79762deb1)
+</details>
+
 - [ ] Spinup virtual machine. 
   - name -- vm1
   - image -- ubuntu server 20.04 
@@ -8,6 +13,12 @@
   - authenticate -- preferably use your own SSH key
   - enable System assigned managed identity
   - enable integration with Azure AD
+
+<details>
+  <summary>Solution</summary>
+  ![image](https://github.com/LumirH/pa193/assets/31672125/8624dd23-1fe1-46bf-8d5e-fdb22c8175a0)
+  ![image](https://github.com/LumirH/pa193/assets/31672125/8fbd94a2-adeb-4c83-a9a5-e81a97ce34d7)
+</details>
 
 - [ ] login to the virtual machine using Putty or similar terminal
   - you need to convert the key to the putty .ppk using puttygen
@@ -29,9 +40,6 @@ As bonus activity, restrict access to the virtual machine to your IP address.
   <summary>Solution</summary>
 
 
-# Create resource group
-
-![image](https://github.com/LumirH/pa193/assets/31672125/53646ab4-b219-4400-999c-55e79762deb1)
 
 # Create VNET
 
@@ -39,8 +47,7 @@ As bonus activity, restrict access to the virtual machine to your IP address.
 ![image](https://github.com/LumirH/pa193/assets/31672125/6f5f4375-4ac0-49a9-80ba-a6a75abed38a)
 
 # Create VM
-![image](https://github.com/LumirH/pa193/assets/31672125/8624dd23-1fe1-46bf-8d5e-fdb22c8175a0)
-![image](https://github.com/LumirH/pa193/assets/31672125/8fbd94a2-adeb-4c83-a9a5-e81a97ce34d7)
+
 
 
 </details>
