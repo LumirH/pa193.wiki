@@ -1,8 +1,9 @@
 
-## 1. Create resource group pa193 in any region
+## 1. Create resource group
 
 Find resource groups in the search bar. Click Create. 
 Choose region West Europe. 
+Name it pa193. 
 
 <details>
 <summary>Solution</summary>
