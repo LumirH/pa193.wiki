@@ -1,5 +1,3 @@
-# Spinup VM
-
 
 ## 1. Create resource group pa193 in any region
 
