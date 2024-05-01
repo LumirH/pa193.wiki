@@ -9,7 +9,12 @@
   - enable integration with Azure AD
 
 - [ ] login to the virtual machine using Putty or similar terminal
-  - you may need to convert the key to the putty .ppk using puttygen
+  - you need to convert the key to the putty .ppk using puttygen
 
-OPTIONAL
+
+### OPTIONAL
+
+If you have completed this task, look around in Azure portal. 
+As bonus activity, restrict access to the virtual machine to your IP address.
+
 - [ ] Restrict access to the VM to your IP address.
