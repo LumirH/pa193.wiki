@@ -1,15 +1,15 @@
-- [ ] create self-signed certificate in Azure Keyvault
+## 1. create self-signed certificate in Azure Keyvault
 
-- [ ] install docker on your jump server
+## 2. install docker on your jump server
 
   - `sudo apt install docker.io`
   - allow azureuser to run docker 
 
-- [ ] open folder task3 
+## 3. open folder task3 
 
   - finish the script `download_cert.py` that will download certificate from Keyvault and copy to the disk 
 
-- [ ] test locally -- 
+## 4. test locally -- 
 
        ### BUILD docker
        docker build . --tag mynginx
@@ -18,7 +18,7 @@
        docker run -p 443:443 mynginx:latest 
 
 
-- [ ] validate certificate 
+## 5. validate certificate 
 
       ### curl https://localhost -k -vvv
 
