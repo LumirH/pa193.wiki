@@ -13,9 +13,8 @@
         ### FIX BUG IN pyopenssl 19.0
         sudo pip3 install pyOpenSSL --upgrade 
 
-        
         #clone repo with sample code
-        git clone https://dev.azure.com/lumirhonus/pa193/_git/nginx-docker
+        git clone https://github.com/LumirH/pa193
 
 
 ## 2. Create azure keyvault in your resource group
@@ -35,6 +34,23 @@
   - name test, value test
   - you need to have Keyvault administrator role assigned, otherwise you cannot add secret
 
+<details>
+<summary>Solution</summary>
+
+First you need to click on Access control (IAM)
+* Add => Role Assignment
+* Choose Key Vault Secrets Officer
+
+![image](https://github.com/LumirH/pa193/assets/31672125/4988984c-0ea8-4012-89b4-587e64feaf82)
+
+* Click Members => Select Members
+
+![image](https://github.com/LumirH/pa193/assets/31672125/d518d9e4-ace7-42a5-9fd4-70149ba5a35f)
+
+Then you can finally create secret. 
+* Secrets => Generate/Import => Create 
+
+</details>
 
 ## 4. Test to downlod the secret using the Service principal 
    - App registrations => New registration
