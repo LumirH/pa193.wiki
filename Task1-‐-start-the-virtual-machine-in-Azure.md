@@ -35,7 +35,8 @@ Name it pa193.
   ![image](https://github.com/LumirH/pa193/assets/31672125/8fbd94a2-adeb-4c83-a9a5-e81a97ce34d7)
 </details>
 
-## login to the virtual machine using Putty or similar terminal
+## 4. Login to the virtual machine
+  - use Putty or similar terminal
   - you need to convert the key to the putty .ppk using puttygen
 
 ***
