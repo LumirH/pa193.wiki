@@ -30,7 +30,6 @@
   - size -- choose cheapest possible (1vcpu, 1gb RAM is enough for this exercise)
   - authenticate -- preferably use your own SSH key
   - enable System assigned managed identity
-  - enable integration with Azure AD
 
 <details>
   <summary>Solution</summary>
