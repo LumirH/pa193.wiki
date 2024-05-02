@@ -50,29 +50,10 @@ Then you can finally create secret.
 
 </details>
 
-## 4. Test to downlod the secret using the Service principal 
-   - App registrations => New registration
-   - Name application "demo-app-${YOUR NAME}")
-   - Create secret for the application, fill the value in the scripts/service_principal.py
-
-   - execute script  python3 service_principal.py. 
-     You should get:
-
-    `Secret with name 'test' and value test was found.`
-    
-<details>
-<summary>Solution</summary>
-
-![image](https://github.com/LumirH/pa193/assets/31672125/c31f9c8e-6573-4dcd-b9c4-144830471247)
-
-![image](https://github.com/LumirH/pa193/assets/31672125/03b2be3e-1cb7-4e93-ae3f-28815e82902c)
-
-</details>
-
 ## 5. Test Managed identity 
   Authenticate via Managed Identity 
   - Assign most appropriate permission to your service principal(application) to access the keyvault
-  - Validate using script service_principal.py
+  - Validate using script managed_identity.py
 
 <details>
 <summary>Solution</summary>
@@ -104,3 +85,22 @@ If it doesn't work, check if you have activated managed identity for your VM.
 
 ![image](https://github.com/LumirH/pa193/assets/31672125/ee73a506-19b4-42d0-946c-50c368693f29)
 
+
+## 4. Test to downlod the secret using the Service principal 
+   - App registrations => New registration
+   - Name application "demo-app-${YOUR NAME}")
+   - Create secret for the application, fill the value in the scripts/service_principal.py
+
+   - execute script  python3 service_principal.py. 
+     You should get:
+
+    `Secret with name 'test' and value test was found.`
+    
+<details>
+<summary>Solution</summary>
+
+![image](https://github.com/LumirH/pa193/assets/31672125/c31f9c8e-6573-4dcd-b9c4-144830471247)
+
+![image](https://github.com/LumirH/pa193/assets/31672125/03b2be3e-1cb7-4e93-ae3f-28815e82902c)
+
+</details>
