@@ -1,11 +1,10 @@
 Lectures:
 
 Class:
-* [PA193_lumir-2023.pptx](https://github.com/LumirH/pa193/files/15181636/PA193_lumir-2023.pptx)
+* [PA193_lumir-2025.pptx](https://github.com/user-attachments/files/19952231/PA193_lumir-2025.pptx)
 
 Seminar:
 * [PA193_lumir-2024-short.pptx](https://github.com/LumirH/pa193/files/15181637/PA193_lumir-2024-short.pptx)
-
 
 ### Create your free Azure account. 
 
